@@ -16,8 +16,10 @@ tags:
 </pre>
 ## alarincon
 <pre>
-  https://www.alrincon.com/imagenesblog3/biancaellabooth/1.jpg
+  https://www.alrincon.com/imagenesblog3/biancaellabooth/[1-32].jpg
+    https://www.alrincon.com/en/blog/the_instagram_of_the_day_bianca_ellabooth.html
   https://www.alrincon.com/2026/milakleinx/[1-40].jpg
+    https://www.alrincon.com/en/blog/the_instagram_of_the_day_milakleinx.html
   https://www.alrincon.com/imagenesblog3/peachy_fn_keen/[1-27].jpg
   https://www.alrincon.com/imagenesblog3/nicolasprost/[1-48].jpg
   https://www.alrincon.com/2026/christianvanduuren/[1-38].jpg
@@ -128,8 +130,396 @@ tags:
   https://www.alrincon.com/imagenesblog/vikki2008/[1-5].jpg
     https://www.tumblr.com/vikkiblowsaday
   https://www.alrincon.com/imagenesblog/demarchelier/[1-10].jpg
-  
+  https://www.alrincon.com/2026/darling_blueberry/[1-42].jpg
+  https://www.alrincon.com/imagenesblog/chati-mix-151012/[1-50].jpg
+  https://www.alrincon.com/imagenesblog/alinatroeva/[1-17].jpg
+  https://www.alrincon.com/imagenesblog/weissenegger/[1-30].jpg
+  https://www.alrincon.com/imagenesblog/finch/[1-20].jpg
+  https://www.alrincon.com/imagenesblog/rehabilitacion-meisel/[1-28].jpg
+  https://www.alrincon.com/imagenesblog/franzsauer/[1-33].jpg
+  https://www.alrincon.com/imagenesblog/conleche/[1-26].jpg
+  https://www.alrincon.com/imagenesblog/gero/[1-23].jpg
+    https://con-leche.tumblr.com/
+    Nancy Reyes
+  https://www.alrincon.com/imagenesblog/dedal/[1-14].jpg
+  https://www.alrincon.com/imagenesblog/enya-bakunova/[1-15].jpg
+  https://www.alrincon.com/imagenesblog/andreatomas/[1-22].jpg
+  https://www.alrincon.com/imagenesblog/chati-mix-251012/[1-50].jpg
+  https://www.alrincon.com/imagenesblog/thorstenklapsch/[1-14].jpg
+    https://thorstenklapsch.de/
+  https://www.alrincon.com/imagenesblog/dorith-mous/[1-11].jpg
+  https://www.alrincon.com/imagenesblog/elenakovaleva/[1-14].jpg
+  https://www.alrincon.com/imagenesblog/steverowland/[1-14].jpg
+  https://www.alrincon.com/imagenesblog/bryansheffield/[1-9].jpg
+    https://www.bryansheffield.com/
+  https://www.alrincon.com/imagenesblog/pazhuerta2007/[1-5].jpg
+  https://www.alrincon.com/imagenesblog/prescott/[1-12].jpg
+    https://blog.corwinprescott.com/
+  https://www.alrincon.com/imagenesblog/romanenko/[1-19].jpg
+    https://romanenko.org/nude/
+    https://romanenko.org/wp-content/uploads/2012/03/Karina-Kablash-by-Yevgen-Romanenko-[01-06].jpg
+    https://romanenko.org/wp-content/uploads/2012/03/Kris-Strange-by-Yevgen-Romanenko-[01-09].jpg
+    https://www.romanenko.org/wp-content/uploads/2012/03/Dorka-Banki-by-Yevgen-Romanenko-[01-06].jpg
+  https://www.alrincon.com/imagenesblog/damon-loble/[1-22].jpg
+  https://www.alrincon.com/imagenesblog/andreagiacobbe/[1-25].jpg
+    https://www.andreagiacobbe.net/
+  https://www.alrincon.com/imagenesblog/matteobertolio/[1-20].jpg
+    https://www.matteobertolio.com/
+  https://www.alrincon.com/imagenesblog/ula-halmirzaev/[1-9].jpg
+    https://500px.com/p/Ula-la
+  https://www.alrincon.com/imagenesblog/chadwicktyler/[1-16].jpg
+  https://www.alrincon.com/imagenesblog/lara-stone-purple/[1-12].jpg
+  https://www.alrincon.com/imagenesblog/mariam-sitchinava/[1-22].jpg
+    https://www.mariamsitchinava.com/
+  https://www.alrincon.com/imagenesblog/geoffroydeboismenu/[1-43].jpg
+  https://www.alrincon.com/imagenesblog/mattfry/[1-13].jpg
+    https://www.tumblr.com/matt-fry/archive
+  https://www.alrincon.com/imagenesblog/camille-rowe-pam-hanson/[1-7].jpg
+  https://www.alrincon.com/imagenesblog/danielle-bryony-gabriella/[1-16].jpg
+  https://www.alrincon.com/imagenesblog/chati-mix-091112/[1-50].jpg
+    https://www.alrincon.com/en/blog/girls-mix_its_normal_if_you_run_out_of_words.html
+  https://www.alrincon.com/imagenesblog/johnperi/[1-20].jpg
+    https://www.photo.net/profile/140041-john-peri/
+  https://www.alrincon.com/imagenesblog/alina-lebedeva/[1-23].jpg
+    https://alina-lebedeva.ru/nude/
+    https://alina-lebedeva.ru/new/
+    https://alina-lebedeva.ru/favs/
+      ^ each of these could be their own Series, lots of good stuff there.
+  https://www.alrincon.com/imagenesblog/denis-goncharov/[1-16].jpg
+    https://www.alrincon.com/en/blog/denis_goncharovs_photography.html
+  https://www.alrincon.com/imagenesblog/fabrice-mabillot/[1-27].jpg
+    https://www.alrincon.com/en/blog/fabrice_mabillots_tumblr.html
+  https://www.alrincon.com/imagenesblog/pabloalmansa/[1-25].jpg
+    https://www.alrincon.com/en/blog/pablo_almansas_photography.html
+    https://pabloalmansa.com/
+  https://www.alrincon.com/imagenesblog/suslenko/[1-16].jpg
+    https://www.alrincon.com/en/blog/romano_suslenkos_photography.html
+    https://vk.ru/suslenko
+  https://www.alrincon.com/imagenesblog/charlesyeh/[1-17].jpg
+  https://www.alrincon.com/imagenesblog/juri/[1-27].jpg
+    https://www.alrincon.com/en/blog/juri_maric_nujolie.html
+    https://www.flickr.com/photos/28750243@N04/
+    https://nujolie.com
+  https://www.alrincon.com/imagenesblog/olaf-martens/[1-34].jpg
+    https://www.alrincon.com/en/blog/olaf_martenss_photography.html
+  https://www.alrincon.com/imagenesblog/estergom/[1-35].jpg
+    http://alrincon.com/en/blog/anastasii_mikhailovs_white_and_black.html
+  https://www.alrincon.com/imagenesblog/chapala/[1-17].jpg
+    https://www.alrincon.com/en/blog/dmitry_chapalas_photography.html
+    https://dmitrychapala.com/
+  https://www.alrincon.com/imagenesblog/limirsmath/[1-29].jpg
+    https://www.alrincon.com/en/blog/limirsmaths_fetishism.html
+  https://www.alrincon.com/imagenesblog/christopheboussamba/[1-16].jpg
+    https://www.alrincon.com/en/blog/christophe_boussamba_show_us_some_erotism.html
+  https://www.alrincon.com/imagenesblog/ludovictaillandier/[1-15].jpg
+    https://500px.com/p/ludovictaillandier
+    https://www.alrincon.com/en/blog/ludovic_taillandier_come_on_in_please.html
+  https://www.alrincon.com/imagenesblog/louisdemirabert/[1-20].jpg
+    https://www.alrincon.com/en/blog/louis_de_miraberts_pornerotism.html
+    https://www.louisdemirabert.com/
+  https://www.alrincon.com/imagenesblog/jemeljanova/[1-13].jpg
+    https://www.alrincon.com/en/blog/sabine_jemeljanova_(ii).html
+  https://www.alrincon.com/imagenesblog/gvkpictures/[1-15].jpg
+    https://www.alrincon.com/en/blog/the_photography_of_gvk_images.html
+    https://www.flickr.com/photos/gvk/
+  https://www.alrincon.com/imagenesblog/nvs/[1-19].jpg
+    https://www.alrincon.com/en/blog/merry_christmas_via_victoria_secret.html
+  https://www.alrincon.com/imagenesblog/kadrulev/[1-19].jpg
+    https://www.alrincon.com/en/blog/stas_kadrulevs_photography.html
+  https://www.alrincon.com/imagenesblog/julianhumphries/[1-21].jpg
+    https://www.alrincon.com/en/blog/julian_humphries_and_his_naked_models.html
+    https://julianplus.tumblr.com/
+  https://www.alrincon.com/imagenesblog/ernestoguzman/[1-21].jpg
+    https://www.deviantart.com/ernestog2
+    https://www.instagram.com/ernestog2photographer/    
+  https://www.alrincon.com/en/blog/alberto_buzzanca_you_deserve_to_be_here.html
+    https://www.alrincon.com/imagenesblog/albertobuzzanca/[1-13].jpg
+  https://www.alrincon.com/imagenesblog/harold-pasion/[1-15].jpg
+    https://www.alrincon.com/en/blog/harold_pasion_we_keep_publishing_the_best_photographers.html
+  https://www.alrincon.com/imagenesblog/sugden/[1-20].jpg
+    https://www.alrincon.com/en/blog/a_new_world_with_rhian_sugden.html
+  https://www.alrincon.com/imagenesblog/rath/[1-20].jpg
+    https://www.alrincon.com/en/blog/oliver_rath_one_year_later.html
+  https://www.alrincon.com/imagenesblog/kniest/[1-26].jpg
+    https://www.alrincon.com/en/blog/oliver_kniest_full_color_erotism.html
+  https://www.alrincon.com/imagenesblog/emanuelecassina/[1-7].jpg
+    https://www.alrincon.com/en/blog/giuvi_palazzi_ted_and_emanuele_cassina_.html
+    https://cassphotos.tumblr.com/archive
+  https://www.alrincon.com/imagenesblog/burnpixel/[1-11].jpg
+    https://www.alrincon.com/en/blog/burn_pixels_photography.html
+  https://www.alrincon.com/imagenesblog/danarichardson/[1-15].jpg
+    https://www.alrincon.com/en/blog/hello_dana_richardson.html
+  https://www.alrincon.com/imagenesblog/johnloumiles/[1-15].jpg
+    https://www.alrincon.com/en/blog/john_miles_lous_photography.html
+  https://www.alrincon.com/imagenesblog/andrade/[1-10].jpg
+    https://www.alrincon.com/en/blog/antonio_andrades_photography.html
+  https://www.alrincon.com/imagenesblog/jorgebispo/[1-20].jpg
+    https://www.alrincon.com/en/blog/jorge_bispo_and_his_nude_models.html
+  https://www.alrincon.com/imagenesblog/abelanet/[1-17].jpg
+    https://www.alrincon.com/en/blog/jam_abelanets_artistic_nudity.html
+  https://www.alrincon.com/imagenesblog/stas/[1-17].jpg
+    https://www.alrincon.com/en/blog/stas_prokhortsevs_photography.html
+  https://www.alrincon.com/imagenesblog/alina/[1-5].jpg
+    https://www.alrincon.com/en/blog/alina_puscau_playboy_and_conan.html#
+  https://www.alrincon.com/imagenesblog/graciehagen/[1-8].jpg
+    https://www.alrincon.com/en/blog/gracie_hagens_photography.html
+    https://www.tumblr.com/graciehagen
+  https://www.alrincon.com/imagenesblog/dickdiamond/[1-10].jpg
+    https://www.alrincon.com/en/blog/dick_diamonds_eroticism.html
+  https://www.alrincon.com/imagenesblog/andyolive/[1-17].jpg
+    https://www.alrincon.com/en/blog/andy_olives_couch.html#
+    https://www.instagram.com/andyolivescastingcouch
+  https://www.alrincon.com/imagenesblog/cameraconvista/[1-11].jpg
+    https://www.alrincon.com/en/blog/camera_con_vista.html
+  https://www.alrincon.com/imagenesblog/bespalov/[1-14].jpg
+    https://www.alrincon.com/en/blog/oleg_bespalov_and_his_nude_models.html
+    https://www.deviantart.com/aledgan
+  https://www.alrincon.com/imagenesblog/chati-mix-040113/[1-50].jpg
+    https://www.alrincon.com/en/blog/girls-mix_the_reencounter.html
+  https://www.alrincon.com/imagenesblog/scottmorgan/[1-15].jpg
+    https://www.alrincon.com/en/blog/scott_morgans_eroticism.html
+  https://www.alrincon.com/imagenesblog/khecho/[1-39].jpg
+    https://www.alrincon.com/en/blog/dan_khechos_photography.html
+  https://www.alrincon.com/imagenesblog/brandonjordan/[1-7].jpg
+    https://www.alrincon.com/en/blog/brandon_jordans_photography.html
+    https://brandonjordanpics.blog/archive
+  https://www.alrincon.com/imagenesblog/igorkoshelev/[1-24].jpg
+    https://500px.com/p/jackvodogrei
+  https://www.alrincon.com/imagenesblog/nipar/[1-13].jpg
+    https://www.alrincon.com/en/blog/brooke_nipars_photography.html
+    https://www.brookenipar.com/
+  https://www.alrincon.com/imagenesblog/emily-urbano/9.jpg
+    https://www.alrincon.com/en/blog/emily_ratajkowski_by_john_urbano.html
+  https://www.alrincon.com/imagenesblog/steverichard/[1-16].jpg
+    https://www.alrincon.com/en/blog/moving_nude_photography_steve_richard.html
+    https://www.steverichard.com/
+  https://www.alrincon.com/imagenesblog/manfredbaumann/[1-30].jpg
+    https://www.alrincon.com/en/blog/manfred_baumanns_most_erotic_work.html
+    https://manfredbaumann.com/
+  https://www.alrincon.com/imagenesblog/joschwab/[1-17].jpg
+    https://www.alrincon.com/en/blog/jo_schwabs_portraits.html
+    https://www.joschwab.com/
+  https://www.alrincon.com/imagenesblog/dita-music/[1-16].jpg
+    https://www.alrincon.com/en/blog/dita_von_teese_a_singer.html
+  https://www.alrincon.com/imagenesblog/murbo/[1-22].jpg
+    https://www.alrincon.com/en/blog/murbo_dagldiyans_photography.html
+  https://www.alrincon.com/imagenesblog/chill/[1-8].jpg
+    https://www.alrincon.com/en/blog/mr_chills_nude_photography.html
+  https://www.alrincon.com/imagenesblog/sashalarina/[1-9].jpg
+    https://www.alrincon.com/en/blog/sasha_larinas_nude_photography.html
+  https://www.alrincon.com/imagenesblog/markvelasquez/[1-18].jpg
+    https://www.alrincon.com/en/blog/mark_velasquezs_erotic_humor.html
+    https://www.tumblr.com/markvelasquez
+  https://www.alrincon.com/imagenesblog/pedrocosta/[1-9].jpg
+    https://www.alrincon.com/en/blog/pedro_costas_nude_photography.html
+    https://pedrocosta.pt/
+  https://www.alrincon.com/imagenesblog/gagavivanco/[1-10].jpg
+    https://www.alrincon.com/en/blog/naked_lady_gaga_by_mariano_vivanco.html
+    https://marianovivanco.com/fine-art/
+  https://www.alrincon.com/imagenesblog/klychnikov/[1-8].jpg
+    https://www.alrincon.com/en/blog/the_photography_of_victor_klychnikov.html
+  https://www.alrincon.com/imagenesblog/russfreeman/[1-16].jpg
+    https://www.alrincon.com/en/blog/the_eroticism_of_russ_freeman.html
+  https://www.alrincon.com/imagenesblog/mise/[1-7].jpg
+    https://www.alrincon.com/en/blog/dal_corso_for_mise_en_cage.html
+  https://www.alrincon.com/imagenesblog/kaigorodov/[1-18].jpg
+    https://www.alrincon.com/en/blog/the_nude_photography_of_gleb_kaigorodov.html
+  https://www.alrincon.com/imagenesblog/radoslawpujan/[1-13].jpg
+    https://www.alrincon.com/en/blog/the_nude_photography_of_radoslaw_pujan.html
+    https://www.radoslawpujan.com/index_dark.html
+  https://www.alrincon.com/imagenesblog/lofromparis/[1-33].jpg
+    https://www.alrincon.com/en/blog/lofromparis.html
+    https://www.tumblr.com/shotsoflod
+  https://www.alrincon.com/imagenesblog/rosieketchup/[1-15].jpg
+    https://www.alrincon.com/en/blog/rosie_jones_for_ketchupmag.html
+  https://www.alrincon.com/imagenesblog/stanton/[1-34].jpg
+    https://www.alrincon.com/en/blog/peter_stantons_fetishism.html
+    https://500px.com/p/mastertouch
+    https://www.deviantart.com/mastertouch/gallery
+  https://www.alrincon.com/imagenesblog/takakihashimoto/[1-17].jpg
+    http://www.takakihashimoto.com/index.html
+  https://www.alrincon.com/imagenesblog/chati-mix-300113/[1-50].jpg
+    https://www.alrincon.com/en/blog/girls-mix_i_dont_forget_you.html
+  https://www.alrincon.com/imagenesblog/artofdan/[1-23].jpg
+    https://www.alrincon.com/en/blog/artofdans_profile.html
+    https://artofdanworld.com/
+  https://www.alrincon.com/imagenesblog/stanko/[1-23].jpg
+    https://www.alrincon.com/en/blog/andrey_stankos_nude_photos.html
+  https://www.alrincon.com/imagenesblog/darrenphillips/[1-14].jpg
+    https://www.alrincon.com/en/blog/the_nude_photos_of_darren_philips.html
+  https://www.alrincon.com/imagenesblog/mirtel/[1-31].jpg
+    https://www.alrincon.com/en/blog/mirtel_bloom_her_own_photos.html
+  https://www.alrincon.com/imagenesblog/sergeevich/[1-18].jpg
+    https://www.alrincon.com/en/blog/the_nude_photography_of_aleksandr_savichev.html
+  https://www.alrincon.com/imagenesblog/mortenlaursen/[1-16].jpg
+    https://www.alrincon.com/en/blog/morten_laursens_nude_photography.html
+  https://www.alrincon.com/imagenesblog/pinoleone/[1-19].jpg
+    https://www.alrincon.com/en/blog/pino_leones_nude_photography.html
+    http://www.pinoleone.com/
+  https://www.alrincon.com/imagenesblog/pablofranco/[1-15].jpg
+    https://www.alrincon.com/en/blog/motorbikes_and_women_pablo_franco.html
+  https://www.alrincon.com/imagenesblog/yarstudio/[1-17].jpg
+    https://www.alrincon.com/en/blog/yaroslav_chalkin_yar_studio.html
+  https://www.alrincon.com/imagenesblog/indis/[1-7].jpg
+    https://www.alrincon.com/en/blog/indis_french_cancan.html
+  https://www.alrincon.com/imagenesblog/marc-hoppe/[1-13].jpg
+    https://www.alrincon.com/en/blog/marc_hoppes_photography.html
+  https://www.alrincon.com/imagenesblog/wellington/[1-31].jpg
+    https://www.alrincon.com/en/blog/boobs_in_wellington_sevens.html
+  https://www.alrincon.com/imagenesblog/kt/[1-19].jpg
+    https://www.alrincon.com/en/blog/kesler_trans_photography.html
+  https://www.alrincon.com/imagenesblog/karpenko/[1-12].jpg
+    https://www.alrincon.com/en/blog/sergey_karpenkos_nude_photography.html
+  https://www.alrincon.com/imagenesblog/aa/[1-25].jpg
+    https://www.alrincon.com/en/blog/a_a_photography.html
+  https://www.alrincon.com/imagenesblog/chati-mix-150213/[1-50].jpg
+    https://www.alrincon.com/en/blog/only_the_best_only_girls-mix.html
+  https://www.alrincon.com/imagenesblog/janaultra/[1-21].jpg
+    https://www.alrincon.com/en/blog/jana_ultra_model_and_photographer.html
+  https://www.alrincon.com/imagenesblog/olgas/[1-21].jpg
+    https://www.alrincon.com/en/blog/olga_stepanians_nude_photography.html
+  https://www.alrincon.com/imagenesblog/marcus-steinmeyer/[1-9].jpg
+    https://www.alrincon.com/en/blog/marcus_steinmeyers_nude_photography.html
+    http://www.msfolio.com/
+  https://www.alrincon.com/imagenesblog/anton-martynov/[1-15].jpg
+    https://www.alrincon.com/en/blog/anton_martynovs_photography.html
+    https://500px.com/p/podakuni
+  https://www.alrincon.com/imagenesblog/yaroslav-betekhtin/[1-14].jpg
+    https://www.alrincon.com/en/blog/yaroslav_betekhtins_photography.html
+    https://500px.com/p/YaroslavBetekhtin
+  https://www.alrincon.com/imagenesblog/vorfas/[1-15].jpg
+    https://www.alrincon.com/en/blog/vorfass_eroticism.html
+    https://vorfas.com/
+  https://www.alrincon.com/imagenesblog/jeffwalls/[1-13].jpg
+    https://www.alrincon.com/en/blog/jeff_wallss_eroticism.html
+  https://www.alrincon.com/imagenesblog/franklinobregon/[1-11].jpg
+    https://www.alrincon.com/en/blog/franklin_obregon_nude_photography.html
+  https://www.alrincon.com/imagenesblog/shaymaria2013/[1-37].jpg
+    https://www.alrincon.com/en/blog/shay_maria_for_benny_gold_(and_more).html
+  https://www.alrincon.com/imagenesblog/scottworldwide/[1-14].jpg
+    https://www.alrincon.com/en/blog/scott_worldwides_eroticism.html
+    https://scottworldwide.tumblr.com/archive
+  https://www.alrincon.com/imagenesblog/rickochoa/[1-22].jpg
+    https://www.alrincon.com/en/blog/rick_ochoas_eroticism.html
+  https://www.alrincon.com/imagenesblog/andrewkaiser/[1-20].jpg
+    https://www.alrincon.com/en/blog/andrew_kaisers_nude_photography.html
+  https://www.alrincon.com/imagenesblog/michaelcombs/[1-19].jpg
+    https://www.alrincon.com/en/blog/michael_combs_photography.html
+  https://www.alrincon.com/imagenesblog/mikeymcmichaels/[1-10].jpg
+    https://www.alrincon.com/en/blog/mikey_mcmichaels_portfolio.html
+  https://www.alrincon.com/imagenesblog/agrisrobs/[1-20].jpg
+    https://www.alrincon.com/en/blog/agris_robs_nude_photography.html
+    https://500px.com/p/agriss
+  https://www.alrincon.com/imagenesblog/brwax/[1-17].jpg
+    https://www.alrincon.com/en/blog/brwax_tumblr.html
+    https://www.tumblr.com/brwax
+  https://www.alrincon.com/imagenesblog/scottfhill/[1-13].jpg
+    https://www.alrincon.com/en/blog/scott_f_hills_eroticism.html
+  https://www.alrincon.com/imagenesblog/aphro/[1-19].jpg
+    https://www.alrincon.com/en/blog/aphro_oner_urban_eroticism.html
+  https://www.alrincon.com/imagenesblog/nycslphoto/[1-19].jpg
+    https://www.alrincon.com/en/blog/nycslphoto_tumblr_account.html
+    https://www.tumblr.com/nycslphoto
+  https://www.alrincon.com/imagenesblog/properlynaughty/[1-23].jpg
+    https://www.alrincon.com/en/blog/the_eroticism_of_properly_naughty.html
+  https://www.alrincon.com/imagenesblog/fudaryli/[1-16].jpg
+    https://www.alrincon.com/en/blog/pierre_fudaryli_eroticism.html
+    https://fudaryli.tumblr.com/
+    https://www.deviantart.com/fudaryli/gallery
+  https://www.alrincon.com/imagenesblog/doraelyse/[1-18].jpg
+    https://www.alrincon.com/en/blog/yoder_and_taylor_by_ankenman_and_montanari.html
+  https://www.alrincon.com/imagenesblog/shadowimagephoto/[1-11].jpg
+    https://www.alrincon.com/en/blog/shadowimagephoto_photography.html
+  https://www.alrincon.com/imagenesblog/bartramakers/[1-21].jpg
+    https://www.alrincon.com/en/blog/bart_ramakers_eroticism.html
+  https://www.alrincon.com/imagenesblog/kemper/[1-28].jpg
+    https://www.alrincon.com/en/blog/kemper_more_tattoos_more_boobs.html
+  https://www.alrincon.com/imagenesblog/shcherbakov-shakti/[1-20].jpg
+    https://www.alrincon.com/en/blog/dima_shcherbakov_and_anna_shakti.html
+    https://500px.com/p/Chuck
+    https://500px.com/p/Shakti
+  https://www.alrincon.com/imagenesblog/stevieray/[1-21].jpg
+    https://www.alrincon.com/en/blog/stevie_ray_nude_photography.html
+  https://www.alrincon.com/imagenesblog/titor/[1-29].jpg
+    https://www.alrincon.com/en/blog/corrado_titor_eroticism.html
+    https://www.tumblr.com/titor
+  https://www.alrincon.com/imagenesblog/mikespears/[1-13].jpg
+    https://www.alrincon.com/en/blog/mike_spears_nude_photography.html
+    https://www.mikespears.net/
+  https://www.alrincon.com/imagenesblog/marekkubacek/[1-11].jpg
+    https://www.alrincon.com/en/blog/marek_kubacek_nude_photography.html
+    https://marekkubacek.cz/
+  https://www.alrincon.com/imagenesblog/goldman/13.jpg
+    https://www.alrincon.com/en/blog/adam_goldman_eroticism.html
+  https://www.alrincon.com/imagenesblog/benveniste/[1-14].jpg
+    https://www.alrincon.com/en/blog/francois_benveniste_nude_photography.html
+  https://www.alrincon.com/imagenesblog/cristianingrosso/[1-17].jpg
+    https://www.alrincon.com/en/blog/cristian_ingrosso_nude_photography.html
+  https://www.alrincon.com/imagenesblog/tsurufoto/[1-12].jpg
+    https://www.alrincon.com/en/blog/aaron_tsuru_photography.html
+    https://www.deviantart.com/tsururadio/gallery
+  https://www.alrincon.com/imagenesblog/elleevans/[1-12].jpg
+    https://www.alrincon.com/en/blog/elle_evans_the_blondie_in_robin_thicke_videoclip.html
+  https://www.alrincon.com/imagenesblog/johntisbury/[1-18].jpg
+    https://www.alrincon.com/en/blog/john_tisbury_the_elegant_vision_of_the_sex_dirty_side.html
+    https://johntisbury.co.uk/
+  https://www.alrincon.com/imagenesblog/dashamari/[1-22].jpg
+    https://www.alrincon.com/en/blog/dasha_and_mari.html
+    https://500px.com/p/DashaMari
+    https://www.deviantart.com/dashamari
+    https://www.behance.net/dashamari
+  https://www.alrincon.com/imagenesblog/stuart-mitchell/[1-24].jpg
+    https://www.alrincon.com/en/blog/stuart_mitchell_aka_walnutwax.html
+  https://www.alrincon.com/imagenesblog/killcollective/[1-15].jpg
+    https://www.alrincon.com/en/blog/kill_collective.html
+    https://killeveryth1ng.tumblr.com/archive
+  https://www.alrincon.com/imagenesblog/jessie-terry/[1-12].jpg
+    https://www.alrincon.com/en/blog/jessie_andrews_posing_again_before_richardson.html
+  https://www.alrincon.com/imagenesblog/jenny-boot/[1-28].jpg
+    https://www.alrincon.com/en/blog/jenny_boot_nude_photography.html
+    https://www.jennyboot.nl/
+  https://www.alrincon.com/imagenesblog/jaycinista/[1-14].jpg
+    https://www.alrincon.com/en/blog/jaycinista_gorgeous_killers_(ii).html
+    https://www.tumblr.com/gorgeouskillers
+    https://www.instagram.com/gorgeouskillers
+  https://www.alrincon.com/imagenesblog/danhecho/[1-13].jpg
+    https://www.alrincon.com/en/blog/dan_hecho_nude_photography.html
+  https://www.alrincon.com/imagenesblog/alexey3011/[1-15].jpg
+    https://www.alrincon.com/en/blog/alexey3011_nude_photography.html
+  https://www.alrincon.com/imagenesblog/jjandre/[1-22].jpg
+    https://www.alrincon.com/en/blog/erotic_legends_jean_jacques_andre.html
+    https://jjandre-ca.com/
+  https://www.alrincon.com/imagenesblog/tamvakis/[1-19].jpg
+    https://www.alrincon.com/en/blog/jason_tamvakis_nude_photography.html
+  https://www.alrincon.com/imagenesblog/catropo/[1-13].jpg
+    https://www.alrincon.com/en/blog/cat_ropo.html
+    https://www.deviantart.com/catropo/gallery
+  https://www.alrincon.com/imagenesblog/damon/[1-13].jpg
+    https://www.alrincon.com/en/blog/damon_loble_(ii).html
+  https://www.alrincon.com/imagenesblog/perrygallagher/[1-23].jpg
+    https://www.alrincon.com/en/blog/perry_gallagher_erotic_photography.html
+    https://perrygallagher.com/
+  https://www.alrincon.com/imagenesblog/yankiyuksel/[1-18].jpg
+    https://www.alrincon.com/en/blog/yanki_yuksel_nude_photography.html
+  https://www.alrincon.com/imagenesblog/ellemuliarchyk/[1-12].jpg
+    https://www.alrincon.com/en/blog/elle_muliarchyk_eroticism.html
+  https://www.alrincon.com/imagenesblog/calvato/[1-26].jpg
+    https://www.alrincon.com/en/blog/calvato_extreme_eroticism.html
+    https://www.calvato.net/
+  https://www.alrincon.com/imagenesblog/malygina/[1-7].jpg
+    https://www.alrincon.com/en/blog/dasha_malygina_by_yuri_treskova.html
+  https://www.alrincon.com/imagenesblog/tikhorskiy/[1-15].jpg
+    https://www.alrincon.com/en/blog/vladimir_tikhorskiy_photography.html
+  https://www.alrincon.com/imagenesblog/averner/[1-27].jpg
+    https://www.alrincon.com/en/blog/alisa_verner_nude_photography_(ii).html
+    https://alisaverner.com
+      https://i0.wp.com/alisaverner.com/upload/photo/25[00-99].jpg <- go forward
+  https://www.alrincon.com/imagenesblog/keslertran2/[1-21].jpg
+    https://www.alrincon.com/en/blog/today_kesler_tran.html
+
+
 </pre>
+
 
 ## player.hu
 <pre>
@@ -142,6 +532,35 @@ tags:
   https://cdn6.babeherder.com/repo-0002/videos/00/18/47/00184766.mp4
 </pre>
 
+## egoallstars
+<pre>
+  https://www.egoallstars.com/wp-content/uploads/2024/10/Inka-Williams-[2-36].jpg
+  https://www.egoallstars.com/wp-content/uploads/2022/08/Odessa-[1-21].jpeg
+    https://www.egoallstars.com/ksenya-in-odessa/20220825015908/8497852
+  https://www.egoallstars.com/wp-content/uploads/2022/01/Anya-Old-Cinema-[1-10].jpeg
+    https://www.egoallstars.com/anya-is-inspired-by-old-cinema/20220120171301/8488815
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Rebecca-Bagnol_by_Hannes-Walendy-[1-23].jpg
+    https://www.egoallstars.com/rebecca-bagnol-nude-shoot-nude-year/20210104182501/8469260
+  https://egoallstars.com/wp-content/uploads/2021/01/Sarah-Louise-Kinsella-[2-12].jpg
+    https://www.egoallstars.com/elle-brittain-doing-good-things/20210105173801/8469399s
+  https://www.egoallstars.com/wp-content/uploads/2021/01/PSTORIES%C2%A9P00[01-25].jpg
+    https://www.egoallstars.com/hanna-lhoumeau-and-mara-lafontan-in-the-artist-studio/20210105190001/8469417
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Nikki-Hillier-by-Frank-Barthold-[1-20].jpg
+    https://www.egoallstars.com/nikki-hillier-nude-in-nature
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Marysia-Malicka-by-Wojciech-Barczuk-[1-15].jpg
+    https://www.egoallstars.com/marysia-malicka-models-headscarfs
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Sloane-Carpet-[1-7].jpg
+    https://www.egoallstars.com/sloane-on-the-carpet
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Ida-Nude-[1-14].jpg
+    https://www.egoallstars.com/ida-in-nature/
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Elsie-Hewitt-Lingerie-Shoot-[1-18].jpg
+    https://www.egoallstars.com/elise-hewitt-for-gooseberry-intimates/
+  https://www.alrincon.com/imagenesblog/corrado/[1-12].jpg
+    https://www.alrincon.com/en/blog/corrado_dalcos_photography.html
+  https://www.egoallstars.com/wp-content/uploads/2021/01/Model-Natalia-Sobieska-[1-17].jpg
+    https://www.egoallstars.com/natalia-sobieska-casual-apartment-hangs/20210126175401/8470899
+
+</pre>
 ## elitebabes
 <pre>
   https://cdn.elitebabes.com/content/200469/00[01-19]-[01-15].jpg
@@ -170,6 +589,7 @@ tags:
   https://www.erographic.com/wp-content/uploads/2014/12/john_running_[01-28].jpg
   https://www.erographic.com/wp-content/uploads/2014/12/imsirreal_[01-24].jpg
   https://www.erographic.com/wp-content/uploads/2014/12/patrick_kaas_[01-16].jpg
+
 </pre>
 
 ## Sandra Torralba
@@ -189,6 +609,7 @@ tags:
   https://www.labiblioteta.com/wp-content/uploads/2014/03/Edita-Vilkeviciute-Monde-Magazine-[01-09].jpg
   https://www.labiblioteta.com/wp-content/uploads/2014/02/Valentina-Matteucci-[01-13].jpg
   https://www.labiblioteta.com/wp-content/uploads/2014/02/Ashley-Sky-jeans-spot-[01-17].jpg
+  https://www.labiblioteta.com/wp-content/uploads/2010/11/Dorien-Rose-nude-[01-21].jpg
 </pre>
 
 ## Toumpano
@@ -202,6 +623,64 @@ tags:
 
 ## mega-xx.pro
 <pre>
-  https://st.mega-xxx.pro/gallery/4/4057/[1-773].jpg
-    w/ wp ( https://i0.wp.com/st.mega-xxx.pro/gallery/4/4057/[1-773].jpg )
-</pre>pre>
+  https://st.mega-xxx.pro/gallery/4/4162/[1-773].jpg
+    w/ wp ( https://i0.wp.com/st.mega-xxx.pro/gallery/4/4162/[1-773].jpg )
+</pre>
+
+
+## xgroovy
+<pre>
+  og https://photos.xgroovy.com/contents/albums/sources/1000/1132/1131.jpg
+  thumb = https://photos.xgroovy.com/contents/albums/main/420x999/1000/1132/1131.jpg
+  extract thumbnail from (for example) https://xgroovy.com/photos/24690/?sort=new
+  the html will look like
+   <img  class="thumb" src="https://photos.xgroovy.com/contents/albums/main/420x999/1000/1113/1112.jpg" alt="blah blah blah "/>
+  extract the thub, and replace /main/dimensions/ with /sources/ and voi-la
+</pre>
+
+## morazzia
+### pb plus
+<pre>
+  og = https://content3.morazzia.com/playboyplus.com/4953/05.jpg
+  tn = https://content3.morazzia.com/playboyplus.com/4953/tn_05.jpg
+</pre>
+
+## yanudist
+<pre>
+  https://i0.wp.com/yanudist.com/wp-content/uploads/2015/01/1.jpg
+    through 2016/09
+</pre>
+
+## eporner
+<pre>
+  https://static-eu-cdn.eporner.com/gallery/jD/qn/VDPbyJeqnjD/33885[622-720]-azzurra-moretti-velvet-desire.jpg
+</pre>
+
+<pre>
+series
+  https://www.janblaskophoto.com/portfolio
+  https://www.janblaskophoto.com/fineartnude
+</pre>
+
+## purple.fr
+<pre>
+  https://i0.wp.com/static.purple.fr/2015/06/PurpleFinal[1-17]-copie.jpg
+    https://purple.fr/diary/amy-nicole-hood-at-home-los-angeles/
+  https://i1.wp.com/static.purple.fr/2015/06/Alethea_Purple-[1-16]-of-16-copie.jpg
+</pre>
+
+## misc
+<pre>
+  https://i1.wp.com/static.purple.fr/2017/03/DSCF2937-copie.jpg
+  https://i0.wp.com/static.purple.fr/2015/11/P1200819-copie2.jpg
+  https://i1.wp.com/static.purple.fr/2015/10/Ankenman_Kaiman-27770003-copie.jpg
+  https://i0.wp.com/static.purple.fr/2015/09/unnamed-23-cpie.jpg
+  https://i1.wp.com/static.purple.fr/2015/06/BB8A8624-copie.jpg
+  https://www.c-heads.com/wp-content/uploads/2014/06/DSC07087.jpg
+  https://www.c-heads.com/wp-content/uploads/2014/06/DSC07125.jpg
+  https://www.c-heads.com/wp-content/uploads/2014/06/DSC07172.jpg
+  https://cdn.directstripper.com/wp-content/uploads/2024/05/emily-kaye-deal-me-in-playboy-[1-15].jpg
+
+  justcool
+  https://images.squarespace-cdn.com/content/v1/6765251fcc69e76cbcd78bc9/9b0a8ec7-ee39-4948-b83c-aea273213aec/L1240327.jpg
+</pre>
